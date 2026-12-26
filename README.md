@@ -4,8 +4,6 @@
 
 From Brussels 🇧🇪, I work on the infrastructure Europe needs to own its digital identity: **profiles, login, wallet and chat** — privacy-first, open and built for human dignity, not lock-in.
 
-<a href="https://rout.be/jdelplanche" target="_blank" rel="noopener"><img src="https://rout.be/api/public/profiles/jdelplanche/badge.svg" alt="Verified on ROUT — @jdelplanche" width="220" height="40" loading="lazy" /></a>
-
 ## ROUT
 
 ROUT is more than a profile or a link page. It is a sovereign digital identity platform for Europe:
