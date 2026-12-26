@@ -1,38 +1,28 @@
 # Jona Zeno Delplanche
 
 **Building [ROUT](https://rout.be) — Europe's sovereign digital identity platform.**
+Brussels, Belgium 🇧🇪🇪🇺
 
-From Brussels 🇧🇪, I work on the infrastructure Europe needs to own its digital identity: **profiles, login, wallet and chat** — privacy-first, open and built for human dignity, not lock-in.
+---
 
-## ROUT
+Europe should own its digital identity. ROUT is the infrastructure for that:
 
-ROUT is more than a profile or a link page. It is a sovereign digital identity platform for Europe:
+**Profiles** · **Login** · **Wallet** · **Chat**
 
-- **Profiles** — a verified, portable public identity you control
-- **Login** — sign in across services without surrendering your identity
-- **Wallet** — credentials and assets under your own control
-- **Chat** — communication infrastructure built on that same identity
-
-Privacy by default, clarity over noise, autonomy over lock-in, accountability over opacity.
-
-## Background
-
-I design with two materials: **space** and **software**. As a spatial designer (Thomas More) and privacy-first technologist, I care about proportion, atmosphere and how systems guide people to move, decide and trust.
+One verified, portable identity — privacy by default, autonomy over lock-in, accountability over opacity. Not a link page. Not another platform that owns you. Identity infrastructure, built in Europe, for Europe.
 
 ## Public work
 
-- [Routbe/rout](https://github.com/Routbe/rout) — ROUT, Europe's sovereign digital identity platform
-- [cloud-blueprint](https://github.com/jdelplanche/cloud-blueprint) — sovereign cloud infrastructure blueprint
-- [cloud-companion](https://github.com/jdelplanche/cloud-companion) — companion tooling for that stack
-- [cloud-code-helper](https://github.com/jdelplanche/cloud-code-helper) — developer tooling
-- [delplanche](https://github.com/jdelplanche/delplanche) — House Delplanche
+- **[Routbe/rout](https://github.com/Routbe/rout)** — the ROUT platform
+- **[Routbe/VION](https://github.com/Routbe/VION)** — part of the ROUT ecosystem
+- **[Delplanche/cloud](https://github.com/Delplanche/cloud)** — sovereign cloud infrastructure
 
-## Find me
+Most of my work lives in private repositories. This is its public face.
 
-- 🌐 [rout.be/jdelplanche](https://rout.be/jdelplanche)
-- 🏛️ [delplanche.com](https://www.delplanche.com)
-- 🔬 [ORCID 0009-0002-8988-246X](https://orcid.org/0009-0002-8988-246X)
-- 💼 [LinkedIn](https://www.linkedin.com/in/jona-delplanche)
-- ✖️ [X — @JonaDelplanche](https://x.com/JonaDelplanche)
+## Background
 
-**Ask me about:** European digital sovereignty, privacy-first identity, spatial design, and building ROUT.
+Spatial designer (Thomas More) and privacy-first technologist. I design with two materials — space and software — and care about proportion, atmosphere, and how systems guide people to move, decide and trust.
+
+---
+
+[rout.be/jdelplanche](https://rout.be/jdelplanche) · [delplanche.com](https://www.delplanche.com) · [ORCID](https://orcid.org/0009-0002-8988-246X) · [LinkedIn](https://www.linkedin.com/in/jona-delplanche) · [X](https://x.com/JonaDelplanche)
